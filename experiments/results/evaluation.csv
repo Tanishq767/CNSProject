@@ -1,0 +1,3 @@
+detector,accuracy,precision,recall,f1
+Rule based,0.9366666666666666,0.8875739644970414,1.0,0.9404388714733543
+Random Forest,1.0,1.0,1.0,1.0
